@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 底：圆角正八边形（八卦）；上面是六爻卦画，红色那一爻是动爻 -->
+  <path d="M 470.3 344.8 L 344.8 470.3 L 167.2 470.3 L 41.7 344.8 L 41.7 167.2 L 167.2 41.7 L 344.8 41.7 L 470.3 167.2 Z" fill="#C8AD84" stroke="#C8AD84" stroke-width="36" stroke-linejoin="round"/>
+  <rect x="124.0" y="121.0" width="110.0" height="30" rx="8" fill="#FFFDF8"/><rect x="278.0" y="121.0" width="110.0" height="30" rx="8" fill="#FFFDF8"/><rect x="124.0" y="169.0" width="264" height="30" rx="8" fill="#FFFDF8"/><rect x="124.0" y="217.0" width="110.0" height="30" rx="8" fill="#FFFDF8"/><rect x="278.0" y="217.0" width="110.0" height="30" rx="8" fill="#FFFDF8"/><rect x="124.0" y="265.0" width="264" height="30" rx="8" fill="#C8402F"/><rect x="124.0" y="313.0" width="110.0" height="30" rx="8" fill="#FFFDF8"/><rect x="278.0" y="313.0" width="110.0" height="30" rx="8" fill="#FFFDF8"/><rect x="124.0" y="361.0" width="264" height="30" rx="8" fill="#FFFDF8"/>
+</svg>

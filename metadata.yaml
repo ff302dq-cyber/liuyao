@@ -1,0 +1,10 @@
+name: astrbot_plugin_jia_liuyao
+display_name: 六爻
+short_desc: 自动投掷十八次，结合固定《周易》文本与纳甲六爻生成可追问排盘。
+desc: 为Bot 提供代码排盘、固定卦爻辞资料、模型解读、OneBot 合并转发和引用原卦追问。
+version: 1.5.0
+author: 菌菌
+repo: https://github.com/ff302dq-cyber/liuyao
+astrbot_version: ">=4.13.0"
+support_platforms:
+  - aiocqhttp

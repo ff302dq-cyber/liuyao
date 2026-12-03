@@ -1,0 +1,51 @@
+{
+  "liuyao_provider_id": {
+    "description": "解卦使用的 LLM Provider",
+    "type": "string",
+    "hint": "可在这里选择更强或更贵的模型处理首次解卦和后续追问；留空则跟随当前会话模型。",
+    "default": "",
+    "_special": "select_provider"
+  },
+  "show_full_chart": {
+    "description": "在第二节点显示完整六爻排盘",
+    "type": "bool",
+    "default": true
+  },
+  "followup_enabled": {
+    "description": "允许引用六爻结果继续追问",
+    "type": "bool",
+    "default": true
+  },
+  "followup_same_user_only": {
+    "description": "只允许原起卦者追问",
+    "type": "bool",
+    "default": true
+  },
+  "followup_max_count": {
+    "description": "每卦最多追问次数",
+    "type": "int",
+    "default": 5
+  },
+  "followup_expire_days": {
+    "description": "六爻结果可追问的有效天数",
+    "type": "int",
+    "default": 30
+  },
+  "forward_node_name": {
+    "description": "合并转发节点显示名称",
+    "type": "string",
+    "default": "甲"
+  },
+  "banned_words": {
+    "description": "禁用词表",
+    "type": "list",
+    "hint": "会写进提示词，让模型写解读和回答追问时避开。带省略号的是句式（如 不是……而是……），单字词指作程度副词的用法（如 极）。不做事后替换，原文不会被改坏",
+    "default": [
+      "不是……而是……",
+      "极其",
+      "极",
+      "稳稳地",
+      "精准地"
+    ]
+  }
+}
